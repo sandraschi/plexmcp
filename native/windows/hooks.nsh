@@ -6,7 +6,7 @@
 ; therefore runs silently (the documented silent-install default).
 !define MCP_REG_NAME "plex-mcp"
 !define MCP_REG_EXE "plex-mcp-backend.exe"
-!include "mcp-clients.nsh"
+!include "${__FILEDIR__}\mcp-clients.nsh"
 !macro KillPlexFleetProcesses
   DetailPrint "Stopping Plex MCP processes..."
   ExecWait 'taskkill /F /IM plex-mcp-backend.exe /T' $0
