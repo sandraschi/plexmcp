@@ -18,7 +18,7 @@ All 24 portmanteau tools (+ 2 sampling tools) are FastMCP 3.2 aligned (`version=
 | `plex_streaming` | `MUTATING` | Sessions, clients, playback control (capabilities vary by Plex API) |
 | `plex_playlist` | `DESTRUCTIVE` | Playlists CRUD and items |
 | `plex_user` | `MUTATING` | Users and permissions |
-| `plex_rag` | `MUTATING` | `sync_metadata`, `sync_subtitles`, `semantic_search`, `search_subtitles` \u2014 see [RAG.md](RAG.md) |
+| `plex_rag` | `MUTATING` | `sync_metadata`, `sync_subtitles`, `semantic_search`, `search_subtitles` - see [RAG.md](RAG.md) |
 | `plex_performance` | `MUTATING` | Server performance metrics, bandwidth, transcodes |
 | `plex_metadata` | `MUTATING` | Metadata refresh, update, organization |
 | `plex_organization` | `MUTATING` | Library organization, clean bundles, optimize database |
